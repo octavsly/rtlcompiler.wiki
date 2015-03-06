@@ -1,0 +1,1 @@
+rtlcompiler project is a collection of TCL scripts which could be used for running RTL Compiler tool.
